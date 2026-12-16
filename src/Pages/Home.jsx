@@ -2,9 +2,9 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
-import Navbar from "../components/Navbar";
-import CategoryCard from "../components/CategoryCard";
-import DifficultySelector from "../components/DifficultySelector";
+import Navbar from "../Components/Navbar";
+import CategoryCard from "../Components/CategoryCard";
+import DifficultySelector from "../Components/DifficultySelector";
 import questions from "../Data/questions";
 
 const categories = [
