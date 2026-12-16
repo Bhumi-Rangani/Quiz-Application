@@ -13,7 +13,7 @@ function Navbar() {
             </div>
 
             <button className="theme-btn">
-                🌙 Dark Mode
+                ☀️ Light Mode
             </button>
         </nav>
     );
