@@ -83,4 +83,4 @@ https://quizmaster-app.netlify.app/
 
 **Bhumi Rangani**
 
-GitHub: GitHub: https://github.com/Bhumi-Rangani
+GitHub: https://github.com/Bhumi-Rangani
